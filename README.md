@@ -7,14 +7,14 @@ repo before every launch.
 ## Playing (friends)
 
 1. Install [Prism Launcher](https://prismlauncher.org/) and sign in with your Microsoft account.
-2. Get `Create-server-instance.zip` from the server's owner (it isn't published here).
+2. Get `Create 1.21.1 Auto (vX.X.X).zip` from the server's owner (it isn't published here).
 3. In Prism: **Add Instance → Import → pick the zip**.
 4. Launch it. The first time, a small window downloads every mod; later launches only
    fetch what changed. The server is already in the multiplayer list, the narrator,
    accessibility and tutorial prompts are skipped, and **B** only opens your backpack.
 
 Mods you add yourself in the instance's `mods` folder are left alone. The default
-configs shipped here (IPN, Xaero's Minimap radar, Just Zoom, BetterF3) are only rewritten
+configs shipped here (IPN, Xaero's Minimap radar, Just Zoom, BetterF3, EMI) are only rewritten
 when the pack's copy of that file changes.
 
 Already have the old `.mrpack` instance? Import the zip as a new instance, and copy
