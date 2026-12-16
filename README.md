@@ -7,10 +7,11 @@ repo before every launch.
 ## Playing (friends)
 
 1. Install [Prism Launcher](https://prismlauncher.org/) and sign in with your Microsoft account.
-2. Download `Create-server-instance.zip` (sent to you or from the Releases page).
+2. Get `Create-server-instance.zip` from the server's owner (it isn't published here).
 3. In Prism: **Add Instance → Import → pick the zip**.
 4. Launch it. The first time, a small window downloads every mod; later launches only
-   fetch what changed.
+   fetch what changed. The server is already in the multiplayer list, the narrator,
+   accessibility and tutorial prompts are skipped, and **B** only opens your backpack.
 
 Mods you add yourself in the instance's `mods` folder are left alone. The default
 configs shipped here (IPN, Xaero's Minimap radar, Just Zoom, BetterF3) are only rewritten
