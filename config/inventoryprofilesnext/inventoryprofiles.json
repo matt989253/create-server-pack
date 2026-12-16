@@ -1,0 +1,47 @@
+{
+    "Features": {
+        "enable_sorting_and_moving": {
+            "value": false
+        },
+        "enable_lock_slots": {
+            "value": false
+        },
+        "highlight_foused_items": {
+            "value": false
+        },
+        "enable_profiles": {
+            "value": false
+        }
+    },
+    "ModSettings": {
+        "first_run": false,
+        "enable_profiles": {
+            "value": false
+        },
+        "enable_lock_slots": {
+            "value": false
+        },
+        "highlight_foused_items": {
+            "value": false
+        }
+    },
+    "LockedSlotsSettings": {
+        "enable_lock_slots": {
+            "value": false
+        }
+    },
+    "AutoRefillSettings": {
+        "refill_before_tool_break": {
+            "value": false
+        },
+        "autorefill_blacklist": "minecraft:ender_chest,minecraft:bucket",
+        "auto_refill_enable_indicator_icons": {
+            "value": false
+        }
+    },
+    "EditProfiles": {
+        "enable_profiles": {
+            "value": false
+        }
+    }
+}
