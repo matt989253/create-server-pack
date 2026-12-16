@@ -17,6 +17,10 @@ file = "config/justzoom/config.json"
 hash = "1f2590e64d1851696c053abd308bfa686bbbbb376545821e1889329b7240c9da"
 
 [[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "5a5c0a25fb3cca39c8b36704edbb4902ea2459d495af906eea447f6b7ccdab5c"
+
+[[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
 hash = "50b7f24881400d3f192242a1ce207aedddf8db3a478b6c42491b19d637e14316"
 
