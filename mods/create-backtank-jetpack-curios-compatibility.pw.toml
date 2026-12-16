@@ -1,0 +1,13 @@
+name = "Create: Backtank & Jetpack Curios Compatibility"
+filename = "create-backtank-jetpack-curios-compatibility-1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fbAcD82l/versions/DJZxrabF/create-backtank-jetpack-curios-compatibility-1.1.jar"
+hash-format = "sha512"
+hash = "80b000df1505290b1daadb189513cb89655dd37956212b36c837b6e9c9767f6feaf9530896941031587e9950c83d02b4add54d81fada7e9d451ca56d69e21bd1"
+
+[update]
+[update.modrinth]
+mod-id = "fbAcD82l"
+version = "DJZxrabF"

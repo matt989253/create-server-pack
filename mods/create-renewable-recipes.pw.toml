@@ -1,0 +1,13 @@
+name = "Create Renewable Recipes"
+filename = "create-renewable-recipes-2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FvS0bhui/versions/6l1eoTXZ/create-renewable-recipes-2.0.jar"
+hash-format = "sha512"
+hash = "b62d9defc1d6f4e141edd74fe314ddabdf674eaa1696c072535c0d67d57e022f9217c7d65dad513a1a9c7ee8e353185c8c56a6280bed4b5bd634b9b481fa3918"
+
+[update]
+[update.modrinth]
+mod-id = "FvS0bhui"
+version = "6l1eoTXZ"

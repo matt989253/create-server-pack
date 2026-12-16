@@ -1,0 +1,13 @@
+name = "Create: Essential recipes"
+filename = "create-essential-recipes-6.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PdKAm3tu/versions/DLqyLZSM/create-essential-recipes-6.0.0.jar"
+hash-format = "sha512"
+hash = "e75bfa3444f419859b6225f2122aa5d2606b05deb93fce54fa5dbbf0506b5562df475b2012a939c2a9f969e84f59d8165139a28743698f577fcf08c445f14c26"
+
+[update]
+[update.modrinth]
+mod-id = "PdKAm3tu"
+version = "DLqyLZSM"
