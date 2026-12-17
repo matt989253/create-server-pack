@@ -1,12 +1,12 @@
 name = "Create server"
 author = "matt989253"
-version = "1.2.2"
+version = "1.2.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7702856b87585bb51ae25c9e6dc0684a5f2b5b90e3051d5d2037f6d711603bfa"
+hash = "c177b321bbc918ab1ed7e7c483789a6dc8f886f19e703e1779c0851bd1e0365e"
 
 [versions]
 minecraft = "1.21.1"
