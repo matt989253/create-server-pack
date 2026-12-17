@@ -240,6 +240,11 @@ hash = "f84033b86540652621530e4b93072d7e34423ea05ad0170498f4e8f8d32d442d"
 metafile = true
 
 [[files]]
+file = "mods/magical-torches.pw.toml"
+hash = "227814d4f88e6ec208b70a02d059668a9bd89bd603c2266f16ac954e393ae136"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
