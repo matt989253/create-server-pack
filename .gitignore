@@ -1,1 +1,3 @@
 *.mrpack
+server-mods/
+__pycache__/

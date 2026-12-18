@@ -22,7 +22,10 @@ Already have the old `.mrpack` instance? Import the zip as a new instance, and c
 
 ## Maintaining
 
-Needs `packwiz` ([build](https://github.com/packwiz/packwiz): `go install github.com/packwiz/packwiz@latest`).
+Needs `packwiz` ([build](https://github.com/packwiz/packwiz) with Go 1.23+:
+`go install github.com/packwiz/packwiz@latest`), Python 3, and for server mods
+[rclone](https://rclone.org/) with an SFTP remote for the server (`nitroserv:` by default;
+its login stays on your computer, never in this repo).
 
 ```
 packwiz modrinth add <slug>      # add a mod (asks about its dependencies)
@@ -30,9 +33,15 @@ packwiz update --all             # update every mod
 packwiz remove <slug>
 ```
 
-Then set the mod's `side` in `mods/<slug>.pw.toml` (`client`, `server` or `both`), run
-`packwiz refresh`, and commit and push. Server mods (`server` + `both`) are pushed to the
-server separately.
+1. Set the mod's `side` in `mods/<slug>.pw.toml` (`client`, `server` or `both`), bump
+   `version` in `pack.toml`, run `packwiz refresh`, and commit.
+2. If a `server` or `both` mod changed: `python tools/sync_server_mods.py --upload`
+   downloads the server's mods (checked against the pack's hashes) and mirrors them to
+   the server with rclone. Push, then restart the server: clients that updated can't
+   join until it runs the same mods.
+3. Client-only changes: just push.
+
+`tools/` and `server-mods/` are ignored by packwiz, so they never reach players.
 
 Keep line endings as they are (`.gitattributes` has `* -text`): `index.toml` lists
 the hash of every file.
